@@ -1,5 +1,0 @@
-{
-  "name": "HRM-Gemini AI Brain",
-  "description": "A web-based simulation of the HRM-Gemini AI's cognitive architecture. This application processes user input through a series of simulated neural components before interacting with the Gemini API to provide a thoughtful response, visualizing the entire 'thought' process.",
-  "requestFramePermissions": []
-}

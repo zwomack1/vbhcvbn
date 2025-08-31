@@ -192,9 +192,11 @@ class OpenRouterClient:
             "model": model or self.model,
             "messages": processed_messages,
             "temperature": temperature,
-            **{"max_tokens": max_tokens} if max_tokens else {},
-            **kwargs
         }
+        if max_tokens:
+            data["max_tokens"] = max_tokens
+
+        data.update(kwargs)
         
         return self._make_request("POST", "/chat/completions", json=data)
     
